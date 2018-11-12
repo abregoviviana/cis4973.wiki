@@ -1,3 +1,3 @@
-Welcome! My name is Viviana Abrego, and this is my wiki page.
+Welcome! My name is Viviana Abrego, and this is my wiki dedicated to the skills I have learned during my time at the University of Tulsa. 
 
-For the fall of 2018, I had to learn a certain set of skills for my Technical Skills and Certifications class at the University of Tulsa. 
+
