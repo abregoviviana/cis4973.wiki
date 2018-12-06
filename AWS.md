@@ -8,7 +8,9 @@ Moreover, if you did not quite understand a certain topic the people in the vide
 
 ### Cons
 
-The AWS Cloud Practitioner training is not ideal for any sort of technical training. Apart from the videos, the Cloud Practitioner training does not provide any sort of labs or exercises to help you create your own AWS environment. To get any sort of exposure to AWS instances and the services offered, you would have pay an obscene amount to just a trial version. Even then, to try an apply the concepts you learned would be difficult because you would also need various licenses for the instances you try to spin up. 
+The AWS Cloud Practitioner Essentials training is not ideal for any sort of technical training. Apart from the videos, the Cloud Practitioner training does not provide any sort of labs or exercises to help you create your own AWS environment. To get any sort of exposure to AWS instances and the services offered, you would have pay an obscene amount to use a simple trial version. Therefore, unless you are an organization looking into bring AWS into your network, obtaining an AWS environment is close to impossible for the average user. 
+
+Because of its lack of hands-on training, the AWS Cloud Practitioner Essentials training is not the best training for anyone who is trying to learn how to use AWS. Moreover, most of what is found in the videos for this training can also be found within the AWS site. You do not need to watch several hours of videos if you were simply curious as to what AWS provides. 
 
 
 
